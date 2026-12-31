@@ -1,7 +1,7 @@
 <br/>
 <div align="center">
 
-<a href="https://mimi-minsoo.github.io/"><img src="assets/title.svg" alt="Hello, World! I'm Minsoo!"></a>
+<a href="https://mimi-minsoo.github.io/"><img src="assets/title.svg" alt="Hello! I'm Minsoo!"></a>
 
 </div>
 
